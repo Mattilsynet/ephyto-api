@@ -1,9 +1,9 @@
 plugins {
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
 
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.spring") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.spring") version "2.5.0"
 
     // Statisk kodeanalyse
     id("org.sonarqube") version "7.6.0.18749"
@@ -44,7 +44,7 @@ configurations.matching { it.name == "detekt" }.all {
 
 dependencyManagement {
     imports {
-        mavenBom("org.springdoc:springdoc-openapi-bom:3.2.0")
+        mavenBom("org.springdoc:springdoc-openapi-bom:3.2.1")
     }
 }
 
