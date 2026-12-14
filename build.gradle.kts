@@ -85,7 +85,7 @@ dependencies {
     implementation("com.sun.xml.ws:rt:4.0.5") {
         exclude(group = "com.sun.xml.bind")
     }
-    implementation("org.glassfish.jaxb:jaxb-core:4.0.9")
+    implementation("org.glassfish.jaxb:jaxb-core:4.0.10")
     implementation("org.glassfish.jaxb:jaxb-runtime:4.0.9")
 
     // jetbrains
