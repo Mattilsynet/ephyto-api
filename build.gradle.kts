@@ -86,7 +86,7 @@ dependencies {
         exclude(group = "com.sun.xml.bind")
     }
     implementation("org.glassfish.jaxb:jaxb-core:4.0.9")
-    implementation("org.glassfish.jaxb:jaxb-runtime:4.0.9")
+    implementation("org.glassfish.jaxb:jaxb-runtime:4.0.10")
 
     // jetbrains
     implementation("org.jetbrains.kotlin:kotlin-reflect")
