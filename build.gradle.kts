@@ -70,7 +70,7 @@ dependencies {
     implementation("com.google.protobuf:protobuf-java")
 
     // gcp
-    implementation(platform("com.google.cloud:spring-cloud-gcp-dependencies:8.3.1"))
+    implementation(platform("com.google.cloud:spring-cloud-gcp-dependencies:9.0.0"))
     implementation("com.google.cloud:spring-cloud-gcp-starter-secretmanager")
     implementation("com.google.cloud:spring-cloud-gcp-starter-storage")
 
@@ -85,8 +85,8 @@ dependencies {
     implementation("com.sun.xml.ws:rt:4.0.5") {
         exclude(group = "com.sun.xml.bind")
     }
-    implementation("org.glassfish.jaxb:jaxb-core:4.0.9")
-    implementation("org.glassfish.jaxb:jaxb-runtime:4.0.9")
+    implementation("org.glassfish.jaxb:jaxb-core:4.0.10")
+    implementation("org.glassfish.jaxb:jaxb-runtime:4.0.10")
 
     // jetbrains
     implementation("org.jetbrains.kotlin:kotlin-reflect")
