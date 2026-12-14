@@ -66,7 +66,7 @@ dependencies {
     implementation("io.nats:jnats")
 
     // protobuf
-    implementation(platform("com.google.protobuf:protobuf-bom:4.36.2"))
+    implementation(platform("com.google.protobuf:protobuf-bom:4.37.0"))
     implementation("com.google.protobuf:protobuf-java")
 
     // gcp
