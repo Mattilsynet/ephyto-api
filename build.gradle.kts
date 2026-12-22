@@ -1,5 +1,5 @@
 plugins {
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
 
     kotlin("jvm") version "2.5.0"
@@ -44,14 +44,14 @@ configurations.matching { it.name == "detekt" }.all {
 
 dependencyManagement {
     imports {
-        mavenBom("org.springdoc:springdoc-openapi-bom:3.2.1")
+        mavenBom("org.springdoc:springdoc-openapi-bom:3.3.0")
     }
 }
 
 dependencies {
 
     // mattilsynet
-    implementation(platform("no.mattilsynet.virtualnats:virtual-nats-bom:2026.06.23-12.08-423921d7d5d1"))
+    implementation(platform("no.mattilsynet.virtualnats:virtual-nats-bom:2026.11.23-09.52-891c3de0bf5d"))
 
     implementation("no.mattilsynet.virtualnats:virtual-nats-core")
     implementation("no.mattilsynet.virtualnats:virtual-nats-spring")
