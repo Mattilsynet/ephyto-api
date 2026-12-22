@@ -66,7 +66,6 @@ dependencies {
     implementation("io.nats:jnats")
 
     // protobuf
-    implementation(platform("com.google.protobuf:protobuf-bom:4.36.2"))
     implementation("com.google.protobuf:protobuf-java")
 
     // gcp
@@ -174,8 +173,21 @@ wsdl2java {
     )
 }
 
+// Resolverer hvilken protobuf-java-versjon spring-cloud-gcp-dependencies faktisk krever,
+// slik at protoc alltid genererer kode som matcher runtime-biblioteket.
+val protobufVersionResolver: Configuration = configurations.create("protobufVersionResolver") {
+    isCanBeConsumed = false
+    extendsFrom(configurations.getByName("implementation"))
+}
+
+val resolvedProtobufVersion = provider {
+    protobufVersionResolver.resolvedConfiguration.resolvedArtifacts
+        .first { it.moduleVersion.id.name == "protobuf-java" }
+        .moduleVersion.id.version
+}
+
 protobuf {
     protoc {
-        artifact = "com.google.protobuf:protoc:4.36.2"
+        artifact = "com.google.protobuf:protoc:${resolvedProtobufVersion.get()}"
     }
 }
